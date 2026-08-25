@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Astro Look — платформа ведической астрологии, обучение и ИИ-астролог</title>
+<meta name="description" content="Astro Look: сервис для практикующих астрологов, обучение ведической астрологии Джйотиш и персональный ИИ-астролог. Промокод на 600 ₽ — попробуйте бесплатно.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#top" class="logo"><span class="logo__glyph">🔮</span><span class="logo__text">Astro Look</span></a>
+    <nav class="nav" id="nav">
+      <a href="#audiences">Направления</a>
+      <a href="#platform">Платформа</a>
+      <a href="#training">Обучение</a>
+      <a href="#pricing">Тарифы</a>
+      <a href="#promo">Промокод</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header__actions">
+      <a href="https://t.me/lookmyinfo" class="btn btn--ghost btn--sm" target="_blank" rel="noopener"><span>Написать в Telegram</span></a>
+      <a href="#promo" class="btn btn--primary btn--sm">Получить промокод</a>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="eyebrow">Ведическая астрология Джйотиш · онлайн-платформа</p>
+        <h1>Astro Look — точная астрология, доступная за пару кликов</h1>
+        <p class="hero__lead">Натальные карты по эфемеридам Swiss Ephemeris, интерпретации с ИИ, обучение Джйотиш с нуля и персональный ИИ-астролог — всё в одном сервисе.</p>
+        <div class="hero__cta">
+          <a href="#promo" class="btn btn--primary btn--lg">Забрать промокод 600 ₽</a>
+          <a href="https://astro.lookmy.info" class="btn btn--outline btn--lg" target="_blank" rel="noopener">Открыть платформу</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat"><span class="stat__num" data-target="60">0</span><span class="stat__suffix">D</span><span class="stat__label">дробных карт D1–D60</span></div>
+          <div class="stat"><span class="stat__num" data-target="6">0</span><span class="stat__label">инструментов анализа карты</span></div>
+          <div class="stat"><span class="stat__num" data-target="3">0</span><span class="stat__label">пакета подписки от 600 ₽</span></div>
+        </div>
+      </div>
+      <div class="hero__card">
+        <div class="hero__card-head">
+          <span class="hero__card-badge">🌙</span>
+          <div>
+            <p class="hero__card-title">Натальная карта</p>
+            <p class="hero__card-sub">Аянамша Лахири · Swiss Ephemeris</p>
+          </div>
+        </div>
+        <ul class="hero__card-list">
+          <li>Дробные карты (варги) D1–D60</li>
+          <li>Йоги, накшатры, караки, аспекты</li>
+          <li>Интерпретация от ИИ на русском языке</li>
+          <li>Периоды Вимшоттари и Аштоттари даша</li>
+        </ul>
+        <div class="hero__card-foot">Расчёт бесплатно · без регистрации</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUDIENCES / 3 DIRECTIONS -->
+  <section class="section" id="audiences">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Кому подойдёт Astro Look</p>
+      <h2 class="section__title section__title--center">Три способа работать с астрологией</h2>
+      <div class="audiences">
+
+        <article class="audience audience--priority">
+          <span class="audience__tag">Приоритет</span>
+          <span class="audience__icon">🪐</span>
+          <h3>Платформа для астрологов</h3>
+          <p>Профессиональный инструмент для консультаций: быстрые точные расчёты, готовые интерпретации от ИИ, экспорт в PDF/DOC для клиентов и личный кабинет с сохранением карт.</p>
+          <ul class="audience__list">
+            <li>Расчёт натальных карт, транзитов, ректификации за секунды</li>
+            <li>Автопоиск йог и оценка их силы (Шадбала)</li>
+            <li>Готовый PDF/DOC-отчёт для клиента вместо ручного набора текста</li>
+            <li>Уведомления о смене периодов даша у ваших клиентов</li>
+          </ul>
+          <a href="#pricing" class="audience__link">Тарифы для практики →</a>
+        </article>
+
+        <article class="audience">
+          <span class="audience__icon">📚</span>
+          <h3>Обучение астрологии</h3>
+          <p>Курсы по ведическим дисциплинам с нуля до практики: Джйотиш, нумерология, хиромантия, ректификация и авторский курс на стыке астрологии и психологии.</p>
+          <ul class="audience__list">
+            <li>Живые вебинары + куратор + проверка домашних заданий</li>
+            <li>Сертификат по окончании любого курса</li>
+            <li>Практика сразу на платформе Astro Look</li>
+          </ul>
+          <a href="#training" class="audience__link">Смотреть курсы →</a>
+        </article>
+
+        <article class="audience">
+          <span class="audience__icon">✨</span>
+          <h3>Персональный ИИ-астролог</h3>
+          <p>Для тех, кто хочет разобраться в себе: постройте свою натальную карту, узнайте текущие транзиты и получите понятную интерпретацию от ИИ — без специальных знаний.</p>
+          <ul class="audience__list">
+            <li>Расчёт карты за 1 минуту по дате, времени и месту рождения</li>
+            <li>Понятный язык вместо астрологических терминов</li>
+            <li>Ведическая нумерология и совместимость в дополнение</li>
+          </ul>
+          <a href="#promo" class="audience__link">Попробовать с промокодом →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PLATFORM FEATURES -->
+  <section class="section section--muted" id="platform">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Возможности сервиса</p>
+      <h2 class="section__title section__title--center">Ведическая астрология, психология и нумерология в одном месте</h2>
+      <div class="grid grid--3">
+        <div class="feature">
+          <span class="feature__icon">🌟</span>
+          <h3>Натальная карта</h3>
+          <p>Расчёт с учётом аянамши Лахири. Дробные карты (варги), аспекты, караки, накшатры и интерпретация от ИИ.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">🌍</span>
+          <h3>Транзиты планет</h3>
+          <p>Текущее положение планет в сравнении с натальной картой. Анализ транзитных аспектов и влияний на жизнь.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">🌀</span>
+          <h3>Йоги в карте</h3>
+          <p>Автоматический поиск классических йог — Гаджа Кесари, Лакшми, Раджа-йога и другие с указанием силы.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">⏳</span>
+          <h3>Ректификация</h3>
+          <p>Уточнение времени рождения методом пошагового перебора с визуализацией изменений.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">🧠</span>
+          <h3>Астро-психология</h3>
+          <p>Синтез ведической астрологии и системно-векторной психологии с практическими рекомендациями.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">🔢</span>
+          <h3>Ведическая нумерология</h3>
+          <p>Число души, число судьбы, матрица событий и циклы жизни на основе имени и даты рождения.</p>
+        </div>
+      </div>
+
+      <div class="why">
+        <div class="why__col">
+          <h3>Почему выбирают нас</h3>
+          <ul class="check-list">
+            <li>Расчёты на основе точных эфемерид (Swiss Ephemeris)</li>
+            <li>Поддержка множества дробных карт (D1–D60) с разными методами</li>
+            <li>Умные уведомления о смене периодов даш (Вимшоттари, Аштоттари и др.)</li>
+            <li>Сохранение карт, автопродление подписок, личный кабинет</li>
+          </ul>
+        </div>
+        <div class="why__col">
+          <h3>Для зарегистрированных пользователей</h3>
+          <ul class="check-list check-list--alt">
+            <li>Сохранение и переключение между картами</li>
+            <li>Получение интерпретаций в PDF и DOC</li>
+            <li>Настройка размера карт и методов расчёта</li>
+            <li>Доступ к полному функционалу при положительном балансе</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINING -->
+  <section class="section" id="training">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Обучение</p>
+      <h2 class="section__title section__title--center">Курсы по ведическим дисциплинам</h2>
+      <p class="section__lead">Астрология (Джйотиш), нумерология и хиромантия — от основ до практики с сертификатом.</p>
+
+      <div class="courses">
+        <article class="course">
+          <h3>Джйотиш: «Три ключа к судьбе»</h3>
+          <p class="course__pos">С нуля научиться видеть судьбу человека через 3 классические ведические системы — целостная диагностика.</p>
+          <div class="course__meta">
+            <span>10 месяцев · 40 занятий по 2 часа</span>
+            <span>Живые вебинары + куратор</span>
+          </div>
+          <div class="course__price">90 000 ₽ <span>за весь курс</span></div>
+        </article>
+
+        <article class="course">
+          <h3>Нумерология: «Код твоей души»</h3>
+          <p class="course__pos">Глубокое погружение в ведическую нумерологию для быстрой диагностики себя и близких, без построения сложного гороскопа.</p>
+          <div class="course__meta">
+            <span>2,5 месяца · 10 занятий раз в неделю</span>
+            <span>Живые вебинары + куратор</span>
+          </div>
+          <div class="course__price">28 000 ₽ <span>за весь курс</span></div>
+        </article>
+
+        <article class="course">
+          <h3>Хиромантия: «Всё на твоих руках»</h3>
+          <p class="course__pos">Ведическая хиромантия как самостоятельный навык — научитесь читать по ладоням.</p>
+          <div class="course__meta">
+            <span>2,5 месяца · 10 занятий раз в неделю</span>
+            <span>Живые вебинары + куратор</span>
+          </div>
+          <div class="course__price">28 000 ₽ <span>за весь курс</span></div>
+        </article>
+
+        <article class="course">
+          <h3>Ректификация времени рождения</h3>
+          <p class="course__pos">Для продвинутого уровня — обучение на ваших собственных картах.</p>
+          <div class="course__meta">
+            <span>1 месяц · 4 занятия раз в неделю</span>
+            <span>Живые вебинары</span>
+          </div>
+          <div class="course__price">9 000 ₽ <span>за весь курс</span></div>
+        </article>
+
+        <article class="course course--wide">
+          <h3>Векторальная карта судьбы</h3>
+          <p class="course__pos">Джйотиш + системно-векторная психология — единственный курс, где 8 векторов читаются прямо из натальной карты через планетарные сигнатуры. Для тех, кто уже знаком с азами Джйотиш.</p>
+          <div class="course__meta">
+            <span>3 месяца · 12 занятий по 2 часа</span>
+            <span>Живые вебинары + куратор</span>
+          </div>
+          <div class="course__price">55 000 ₽ <span>за весь курс</span></div>
+        </article>
+      </div>
+      <p class="courses__note">По окончании любого из курсов вы получаете сертификат о пройденной программе. Запись на обучение: <a href="tel:+79254696767">+7 (925) 469-67-67</a></p>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section section--muted" id="pricing">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Тарифы платформы</p>
+      <h2 class="section__title section__title--center">Доступ к полному функционалу расчётов</h2>
+      <div class="pricing">
+        <article class="price-card">
+          <h3>Месяц</h3>
+          <div class="price-card__price">600 ₽</div>
+          <ul class="check-list">
+            <li>Полный доступ ко всем расчётам</li>
+            <li>Сохранение карт в личном кабинете</li>
+            <li>Интерпретации от ИИ</li>
+          </ul>
+          <a href="#promo" class="btn btn--outline btn--full">Выбрать</a>
+        </article>
+        <article class="price-card price-card--popular">
+          <span class="price-card__badge">Выгоднее</span>
+          <h3>Два месяца</h3>
+          <div class="price-card__price">1 000 ₽</div>
+          <ul class="check-list">
+            <li>Всё из тарифа «Месяц»</li>
+            <li>Экспорт интерпретаций в PDF/DOC</li>
+            <li>Уведомления о сменах периодов даша</li>
+          </ul>
+          <a href="#promo" class="btn btn--primary btn--full">Выбрать</a>
+        </article>
+        <article class="price-card">
+          <h3>Год</h3>
+          <div class="price-card__price">3 000 ₽</div>
+          <ul class="check-list">
+            <li>Всё из тарифа «Два месяца»</li>
+            <li>Автопродление подписки</li>
+            <li>Максимальная выгода на длинной дистанции</li>
+          </ul>
+          <a href="#promo" class="btn btn--outline btn--full">Выбрать</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMO / LEAD FORM -->
+  <section class="section promo" id="promo">
+    <div class="container promo__inner">
+      <div class="promo__content">
+        <p class="eyebrow">Промокод</p>
+        <h2>Заберите 600 ₽ на первый доступ к Astro Look</h2>
+        <p class="hero__lead">Оставьте заявку — пришлём промокод на 600 ₽, которого хватит на месяц полного доступа, и подскажем, с чего начать: расчёт своей карты, запись на курс или подключение как практикующий астролог.</p>
+        <ul class="check-list">
+          <li>Промокод приходит в Telegram в течение дня</li>
+          <li>Действует на любой из трёх тарифов подписки</li>
+          <li>Подскажем формат под вашу задачу — бесплатно, без обязательств</li>
+        </ul>
+      </div>
+      <form class="form" id="leadForm">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <label>
+          Имя
+          <input type="text" name="name" placeholder="Как к вам обращаться" required>
+        </label>
+        <label>
+          Telegram или телефон
+          <input type="text" name="contact" placeholder="@username или +7 900 000-00-00" required>
+        </label>
+        <label>
+          Что интересует
+          <select name="interest">
+            <option>Хочу работать как астролог на платформе</option>
+            <option>Хочу пройти обучение</option>
+            <option>Хочу рассчитать свою карту (для себя)</option>
+          </select>
+        </label>
+        <label>
+          Комментарий
+          <textarea name="comment" rows="3" placeholder="Необязательно"></textarea>
+        </label>
+        <button type="submit" class="btn btn--primary btn--full">Получить промокод 600 ₽</button>
+        <p class="form__hint">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="process">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Как начать</p>
+      <h2 class="section__title section__title--center">От заявки до первой карты — 5 шагов</h2>
+      <div class="steps">
+        <div class="step"><span class="step__num">1</span><h3>Оставляете заявку</h3><p>Заполняете форму или пишете в Telegram @lookmyinfo</p></div>
+        <div class="step"><span class="step__num">2</span><h3>Получаете промокод</h3><p>Промокод на 600 ₽ приходит в течение дня</p></div>
+        <div class="step"><span class="step__num">3</span><h3>Регистрируетесь</h3><p>Создаёте аккаунт на astro.lookmy.info и активируете код</p></div>
+        <div class="step"><span class="step__num">4</span><h3>Строите карту</h3><p>Вводите дату, время и место рождения — расчёт готов за секунды</p></div>
+        <div class="step"><span class="step__num">5</span><h3>Получаете интерпретацию</h3><p>Читаете разбор от ИИ или выгружаете PDF/DOC для клиента</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--muted" id="faq">
+    <div class="container container--narrow">
+      <p class="eyebrow eyebrow--center">Вопросы</p>
+      <h2 class="section__title section__title--center">Частые вопросы</h2>
+      <div class="faq">
+        <details class="faq__item">
+          <summary>Нужно ли разбираться в астрологии, чтобы пользоваться сервисом?</summary>
+          <p>Нет. Базовый расчёт натальной карты и интерпретация от ИИ доступны в понятной форме без специальных знаний. Для глубокой работы предусмотрен расширенный режим и курсы обучения.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Чем платформа полезна практикующему астрологу?</summary>
+          <p>Расчёты по Swiss Ephemeris, все дробные карты D1–D60, автопоиск йог, Шадбала, ректификация и готовый PDF/DOC-отчёт экономят часы ручной работы на каждой консультации.</p>
+        </details>
+        <details class="faq__item">
+          <summary>На что действует промокод 600 ₽?</summary>
+          <p>Промокод покрывает тариф «Месяц» полностью или частично засчитывается на тарифы «Два месяца» и «Год». Пришлём код в Telegram после заявки.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Можно ли начать с обучения, а потом перейти на платный тариф?</summary>
+          <p>Да, это обычный путь. Многие проходят курс «Три ключа к судьбе» или «Векторальная карта судьбы», а затем используют платформу как рабочий инструмент.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Что входит в тариф «Год» за 3 000 ₽?</summary>
+          <p>Полный доступ ко всем расчётам, сохранение карт, экспорт в PDF/DOC, уведомления о сменах периодов даша и автопродление подписки — на 12 месяцев по цене двух месяцев с наценкой всего в 2 000 ₽.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Расчёты действительно точные?</summary>
+          <p>Да, в основе — Swiss Ephemeris, стандарт профессиональной астрологии, с аянамшей Лахири и поддержкой множества методов расчёта дробных карт.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer" id="contacts">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#top" class="logo"><span class="logo__glyph">🔮</span><span class="logo__text">Astro Look</span></a>
+      <p>Ведическая астрология, обучение и ИИ-астролог в одном сервисе.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Разделы</h4>
+      <a href="#audiences">Направления</a>
+      <a href="#platform">Платформа</a>
+      <a href="#training">Обучение</a>
+      <a href="#pricing">Тарифы</a>
+    </div>
+    <div class="footer__col">
+      <h4>Контакты</h4>
+      <a href="https://t.me/lookmyinfo" target="_blank" rel="noopener">Telegram: @lookmyinfo</a>
+      <a href="mailto:alex@lookmy.info">alex@lookmy.info</a>
+      <a href="tel:+79254696767">+7 (925) 469-67-67 (обучение)</a>
+      <a href="https://astro.lookmy.info" target="_blank" rel="noopener">astro.lookmy.info</a>
+    </div>
+    <div class="footer__col">
+      <h4>Правовое</h4>
+      <a href="https://astro.lookmy.info/about.php#2" target="_blank" rel="noopener">Публичная оферта</a>
+      <a href="https://astro.lookmy.info/about.php#3" target="_blank" rel="noopener">Политика обработки ПД</a>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <span id="year"></span> Astro Look</span>
+    <span>Все расчёты носят информационный характер</span>
+  </div>
+</footer>
+
+<a href="https://t.me/lookmyinfo" class="fab" target="_blank" rel="noopener" aria-label="Написать в Telegram">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M21.5 3.5L2.5 11L9 13.5M21.5 3.5L18.5 21L9 13.5M21.5 3.5L9 13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
