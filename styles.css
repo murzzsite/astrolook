@@ -213,16 +213,18 @@ h1, h2, h3 { font-family: var(--ff-head); font-weight: 700; color: var(--indigo-
 
 /* Promo / form */
 .promo { padding: 96px 0; background: linear-gradient(135deg, var(--indigo-dark), var(--indigo)); color: #fff; }
-.promo__inner { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.promo__inner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; align-items: center; }
 .promo .eyebrow { color: var(--gold); }
 .promo h2 { color: #fff; font-size: 32px; margin-bottom: 16px; }
 .promo .hero__lead { color: rgba(255,255,255,0.82); }
 .promo .check-list li { color: rgba(255,255,255,0.9); }
 .promo .check-list li::before { color: var(--gold); }
 
+.promo__content, .form, .form label { min-width: 0; }
 .form { background: var(--surface); border-radius: var(--radius); padding: 32px; display: flex; flex-direction: column; gap: 16px; box-shadow: var(--shadow); }
 .form label { display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; font-weight: 600; color: var(--ink); }
 .form input, .form select, .form textarea {
+  min-width: 0; width: 100%; max-width: 100%;
   font-family: var(--ff-body);
   padding: 12px 14px;
   border-radius: 10px;
@@ -314,7 +316,7 @@ h1, h2, h3 { font-family: var(--ff-head); font-weight: 700; color: var(--indigo-
   .course--wide { grid-column: span 1; }
   .pricing { grid-template-columns: 1fr; }
   .price-card--popular { transform: none; }
-  .promo__inner { grid-template-columns: 1fr; }
+  .promo__inner { grid-template-columns: minmax(0, 1fr); }
   .steps { grid-template-columns: repeat(2, 1fr); }
   .footer__inner { grid-template-columns: 1fr 1fr; }
 }
