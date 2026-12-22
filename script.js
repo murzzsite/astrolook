@@ -46,6 +46,12 @@
     fd.forEach((v, k) => { payload[k] = v; });
 
     if (payload._gotcha) return;
+    // Capture only known campaign fields when a visitor submits the form.
+    const campaign = new URLSearchParams(location.search);
+    for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content']) {
+      const value = campaign.get(key);
+      if (value) payload[key] = value.slice(0, 100);
+    }
 
     if (!payload.name || !payload.contact) {
       alert('Заполните имя и контакт');
